@@ -6352,3 +6352,5 @@ timestamp,city,temperature,description
 2027-01-01T21:54:35.025Z,Manchester,3.25,broken clouds
 2027-01-02T02:21:04.602Z,Manchester,0.52,fog
 2027-01-02T02:21:04.605Z,Manchester,0.63,fog
+2027-01-02T10:59:49.872Z,Manchester,0.79,overcast clouds
+2027-01-02T10:59:49.876Z,Manchester,0.79,overcast clouds
